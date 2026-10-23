@@ -14,9 +14,9 @@
 		<Metadata name="Catalog.Товары" id="f82963e9-5566-4bbc-b07d-1c09209a03c0" configVersion="c8818828618cec40beb05186939213d400000000"/>
 		<Metadata name="CommonModule.КаналTelegram" id="9099dd7c-7b53-444e-9906-1d1e7e62860f" configVersion="f80bd95113ff8f45b61d4c97437e7cd100000000"/>
 		<Metadata name="CommonModule.КаналTelegram.Module" id="9099dd7c-7b53-444e-9906-1d1e7e62860f.0" configVersion="edf0af1148165f4e83e46d5a52dca62e00000000"/>
-		<Metadata name="CommonModule.ПульсПродаж" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac" configVersion="9d8f7b299f4cb54e89533e71a4706dd600000000"/>
-		<Metadata name="CommonModule.ПульсПродаж.Module" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac.0" configVersion="b3050b27cd779e46ac4e980a936aba6f00000000"/>
-		<Metadata name="Configuration.Конфигурация" id="f2cc07d8-043c-46d1-b4f2-bed9858e04ec" configVersion="8e9e12244182654fa80d3a3d2243d79500000000"/>
+		<Metadata name="CommonModule.ПульсПродаж" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac" configVersion="01ff5de5dfa24b428ff1a8c5dd8e5f9600000000"/>
+		<Metadata name="CommonModule.ПульсПродаж.Module" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac.0" configVersion="2e85672cb00dab4ba304d5d1e4642b9400000000"/>
+		<Metadata name="Configuration.Конфигурация" id="f2cc07d8-043c-46d1-b4f2-bed9858e04ec" configVersion="b3540e5379ccbc478a760f60053577a700000000"/>
 		<Metadata name="Constant.ПоследнийИдентификаторОбновления" id="76889684-6259-460e-bddc-8bf1e282122c" configVersion="aeeb861dd208c44db654ac158b53b42e00000000"/>
 		<Metadata name="Constant.ТокенTelegram" id="bb376f46-51d2-49ad-b15a-62db6a918915" configVersion="3470757f8e6d544391a4396e3d550a7100000000"/>
 		<Metadata name="DataProcessor.ТестОтправки" id="f3171057-ea00-4535-b1f5-13717ca0a3fb" configVersion="2673069c04cdd54a983d63b7225b2eb100000000"/>
@@ -35,5 +35,7 @@
 			<Metadata name="Enum.КаналыДоставки.EnumValue.MAX" id="8206d6b9-d4eb-4fae-b97b-25156e6e5902"/>
 		</Metadata>
 		<Metadata name="Language.Русский" id="cfeccf79-c793-4f2d-a483-d9065c2964de" configVersion="b0f88754f8c645499b52a2c48cd58f8600000000"/>
+		<Metadata name="ScheduledJob.ЕжедневнаяСводка" id="1755f125-a6cc-4fd0-862e-6f3ab00755d9" configVersion="630655f26e401f4ebd11a8bba6c5507000000000"/>
+		<Metadata name="ScheduledJob.ЕжедневнаяСводка.Schedule" id="1755f125-a6cc-4fd0-862e-6f3ab00755d9.0" configVersion="2f170a8ab2d8da478262b8f4241db59200000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
