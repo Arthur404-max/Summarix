@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.Продажи" id="4a9ea017-61ba-41ff-a13f-f35c5be4f4b9" configVersion="ffff3261e5923248866271c8d183a8b000000000">
+			<Metadata name="AccumulationRegister.Продажи.Dimension.Товар" id="39994927-e69f-41c3-b330-aa5fb77e8877"/>
+			<Metadata name="AccumulationRegister.Продажи.Dimension.Клиент" id="adeaa55a-d7fa-42c7-bd0a-9b165f7bbde1"/>
+			<Metadata name="AccumulationRegister.Продажи.Resource.Сумма" id="dc5daee2-c493-4aa6-9856-761a805a079a"/>
+		</Metadata>
+		<Metadata name="Catalog.Клиенты" id="71622d61-21ca-4190-9c84-2fd1c03eedb9" configVersion="3da2ad39496b6549940ad036fb09477200000000"/>
+		<Metadata name="Catalog.ПолучателиОтчетов" id="99df018d-b312-4274-8a37-c5f4d31becd9" configVersion="d7a9877a10fc1048b17e4313a35581b200000000">
+			<Metadata name="Catalog.ПолучателиОтчетов.Attribute.Канал" id="5658ff30-f29a-421b-bbcb-509da2745def"/>
+			<Metadata name="Catalog.ПолучателиОтчетов.Attribute.ИдентификаторЧата" id="7ea75a91-1ab2-4e88-bf2f-2fd8f4184255"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары" id="f82963e9-5566-4bbc-b07d-1c09209a03c0" configVersion="c8818828618cec40beb05186939213d400000000"/>
+		<Metadata name="CommonModule.КаналTelegram" id="9099dd7c-7b53-444e-9906-1d1e7e62860f" configVersion="f80bd95113ff8f45b61d4c97437e7cd100000000"/>
+		<Metadata name="CommonModule.КаналTelegram.Module" id="9099dd7c-7b53-444e-9906-1d1e7e62860f.0" configVersion="edf0af1148165f4e83e46d5a52dca62e00000000"/>
+		<Metadata name="CommonModule.ПульсПродаж" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac" configVersion="91c72c10d1c7704baad28830d352277c00000000"/>
+		<Metadata name="CommonModule.ПульсПродаж.Module" id="57a5e533-40cf-4be0-a6e8-fadb5265dfac.0" configVersion="24627023bffe604bb360f015a67a0d1f00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="f2cc07d8-043c-46d1-b4f2-bed9858e04ec" configVersion="b3540e5379ccbc478a760f60053577a700000000"/>
+		<Metadata name="Constant.ПоследнийИдентификаторОбновления" id="76889684-6259-460e-bddc-8bf1e282122c" configVersion="aeeb861dd208c44db654ac158b53b42e00000000"/>
+		<Metadata name="Constant.ТокенTelegram" id="bb376f46-51d2-49ad-b15a-62db6a918915" configVersion="3470757f8e6d544391a4396e3d550a7100000000"/>
+		<Metadata name="DataProcessor.ТестОтправки" id="f3171057-ea00-4535-b1f5-13717ca0a3fb" configVersion="2673069c04cdd54a983d63b7225b2eb100000000"/>
+		<Metadata name="DataProcessor.ТестОтправки.Form.ФормаОбработки" id="8efcfa0d-1452-4337-99af-d67fbd500a26" configVersion="b7e2fde97ce14946a99916dd2c39a32100000000"/>
+		<Metadata name="DataProcessor.ТестОтправки.Form.ФормаОбработки.Form" id="8efcfa0d-1452-4337-99af-d67fbd500a26.0" configVersion="a17f0af0c6289c47ae0bbfce2350e68e00000000"/>
+		<Metadata name="DataProcessor.ТестОтправки.ObjectModule" id="f3171057-ea00-4535-b1f5-13717ca0a3fb.0" configVersion="ae72ee2e5bb5de49bd0691d0a564418400000000"/>
+		<Metadata name="Document.Продажа" id="900caf3f-6b1e-4576-8b48-bd2ca9de8b76" configVersion="45c5e3dc0f727644a8d38823e37fceb300000000">
+			<Metadata name="Document.Продажа.Attribute.Товар" id="3c0f375b-9491-427f-a376-14511f715633"/>
+			<Metadata name="Document.Продажа.Attribute.Клиент" id="70a4293b-8f21-4e0c-ac9a-4cb326a25429"/>
+			<Metadata name="Document.Продажа.Attribute.Сумма" id="e0604a87-c31a-420d-b53b-8cd2a6d15253"/>
+		</Metadata>
+		<Metadata name="Document.Продажа.ObjectModule" id="900caf3f-6b1e-4576-8b48-bd2ca9de8b76.0" configVersion="d35a5e552a5c8149a9138ec3a194f72700000000"/>
+		<Metadata name="Enum.КаналыДоставки" id="0dabe6b1-f078-4b41-ad36-aae60e984092" configVersion="795cdb3feb1e47459dc001eccc30977500000000">
+			<Metadata name="Enum.КаналыДоставки.EnumValue.Telegram" id="4d971522-40ac-41df-92a3-f55a537a09de"/>
+			<Metadata name="Enum.КаналыДоставки.EnumValue.VK" id="575e730a-0b72-4a8a-a416-ffa8368e2c72"/>
+			<Metadata name="Enum.КаналыДоставки.EnumValue.MAX" id="8206d6b9-d4eb-4fae-b97b-25156e6e5902"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="cfeccf79-c793-4f2d-a483-d9065c2964de" configVersion="b0f88754f8c645499b52a2c48cd58f8600000000"/>
+		<Metadata name="ScheduledJob.ЕжедневнаяСводка" id="1755f125-a6cc-4fd0-862e-6f3ab00755d9" configVersion="630655f26e401f4ebd11a8bba6c5507000000000"/>
+		<Metadata name="ScheduledJob.ЕжедневнаяСводка.Schedule" id="1755f125-a6cc-4fd0-862e-6f3ab00755d9.0" configVersion="2f170a8ab2d8da478262b8f4241db59200000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
