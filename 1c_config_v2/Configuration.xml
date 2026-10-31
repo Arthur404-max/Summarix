@@ -248,6 +248,7 @@
 			<CommonModule>КаналTelegram</CommonModule>
 			<CommonModule>ПульсПродаж</CommonModule>
 			<ScheduledJob>ЕжедневнаяСводка</ScheduledJob>
+			<ScheduledJob>ОбработкаКомандБота</ScheduledJob>
 			<Constant>ТокенTelegram</Constant>
 			<Constant>ПоследнийИдентификаторОбновления</Constant>
 			<Catalog>Товары</Catalog>
